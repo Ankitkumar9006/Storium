@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import axios from "axios";
 import { Session } from "./lib/better-auth/auth-types";
-import { APP_URL } from "./lib/env";
+//import { APP_URL } from "./lib/env";
 
 // async function getMiddlewareSession(req: NextRequest) {
 //   console.log(req.nextUrl.origin);
