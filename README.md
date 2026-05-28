@@ -85,7 +85,7 @@ Installation & Setup
 
 Clone the repository:
 
-git clone https://github.com/ParthDedhia1304/storium.git
+git clone https://github.com/Ankitkumar9006/Storium
 cd storium
 
 
@@ -141,7 +141,7 @@ Open your browser and visit 👉 http://localhost:3000
 
 For questions, feedback, or collaboration opportunities, feel free to reach out:
 
-Author: Parth Dedhia
+Author: Ankit Kumar
 
 This project is licensed under the MIT License — see the LICENSE
  file for details.
