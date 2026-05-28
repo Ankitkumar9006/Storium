@@ -4,7 +4,9 @@ import { cookies } from "next/headers";
 import { Session } from "@/lib/better-auth/auth-types";
 
 export async function getSession() {
-  const cookieHeader = cookies().toString();
+  const cookieStore = await cookies();  
+const cookieHeader = cookieStore.toString();  
+
   const baseURL =
     process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000"; // fallback
 
@@ -20,3 +22,7 @@ export async function getSession() {
     return err;
   }
 }
+
+
+
+

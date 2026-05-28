@@ -46,16 +46,27 @@ const UploadButton = () => {
     onSuccess: (newData) => {
       queryClient.setQueryData(
         ["files", newData.category],
-        (oldData: { files: IFile[] }) => {
-          const uploadedFile = newData.file;
-          const oldFile = oldData.files || [];
+        // (oldData: { files: IFile[] }) => {
+        //   const uploadedFile = newData.file;
+        //   const oldFile = oldData.files || [];
 
-          const newMergeFiles = [uploadedFile, ...oldFile];
+        //   const newMergeFiles = [uploadedFile, ...oldFile];
 
-          const updatedData = { ...oldData, files: newMergeFiles };
+        //   const updatedData = { ...oldData, files: newMergeFiles };
 
-          return updatedData;
-        }
+        //   return updatedData;
+        // }
+
+        (oldData?: { files: IFile[] }) => {
+  const uploadedFile = newData.file;
+  const oldFile = oldData?.files || [];
+
+  const newMergeFiles = [uploadedFile, ...oldFile];
+
+  const updatedData = { ...oldData, files: newMergeFiles };
+
+  return updatedData;
+}
       );
 
       toast(newData?.message, {
