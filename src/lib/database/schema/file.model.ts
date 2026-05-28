@@ -20,8 +20,9 @@ export interface IFile {
 
 // Extend Mongoose's Document and override _id type
 interface FileModel extends Omit<IFile, "_id">, Document {
-  _id: string;
+ 
 }
+// _id: string;
 
 const fileSchema: Schema<FileModel> = new Schema(
   {
