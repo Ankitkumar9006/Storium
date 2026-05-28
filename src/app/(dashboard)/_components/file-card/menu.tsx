@@ -447,7 +447,10 @@ export const RenameFileForm = ({
           const newFile = newData.file;
 
           const withNewFiles = oldFiles.map((oldFile) =>
-            oldFile._id === newFile?._id ? newFile : oldFile
+            //oldFile._id === newFile?._id ? newFile : oldFile
+          oldFile._id.toString() === newFile?._id?.toString()
+                   ? newFile
+                   : oldFile
           );
 
           const updatedData = {
